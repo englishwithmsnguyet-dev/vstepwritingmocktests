@@ -198,7 +198,7 @@
         const secStr = remSec < 10 ? '0' + remSec : String(remSec);
         return {
             text: `${mins} phút ${secStr} giây`,
-            isOver40Min: sec > 40 * 60
+            isOver60Min: sec > 60 * 60
         };
     }
 
@@ -602,7 +602,7 @@
                         <div class="vrr-cell-label">⏱️ Thời gian viết &amp; Số từ</div>
                         <div class="vrr-cell-val">
                             ${escHtml(dur.text)}
-                            ${dur.isOver40Min ? '<span class="vrr-overtime-tag">Quá 40 phút</span>' : ''}
+                            ${dur.isOver60Min ? '<span class="vrr-overtime-tag">Quá 60 phút</span>' : ''}
                         </div>
                         <div class="vrr-cell-sub">✍️ Tổng số từ: <strong>${totalWords} từ</strong> (T1: ${t1w} • T2: ${t2w})</div>
                     </div>
